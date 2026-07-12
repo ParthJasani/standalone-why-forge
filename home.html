@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forge Plumbing Australia</title>
+    <meta
+      name="description"
+      content="Forge Plumbing Australia - Wholesale Plumbing Supplies for Licensed Plumbers."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Common styles (shared across all pages) -->
+    <link rel="stylesheet" href="common.css" />
+    <!-- Page-specific styles -->
+    <link rel="stylesheet" href="home.css" />
+  </head>
+
+  <body>
+    <!-- FORGE HOMEPAGE (Guest View) -->
+    <div class="fp-home-guest">
+      <!-- HERO CAROUSEL -->
+      <section class="fp-hero-carousel">
+        <div class="fp-carousel-track" id="carouselTrack">
+          <div class="fp-slide">
+            <a href="/why-forge" class="fp-slide-link">
+              <picture>
+                <source
+                  media="(max-width: 768px)"
+                  srcset="images/A-better-way-banner-mobile.png"
+                />
+                <img
+                  class="fp-slide-img"
+                  src="images/A-better-way-banner.png"
+                  alt="About Forge"
+                />
+              </picture>
+            </a>
+          </div>
+
+          <div class="fp-slide">
+            <a href="/products" class="fp-slide-link">
+              <picture>
+                <source
+                  media="(max-width: 768px)"
+                  srcset="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/May-special-mobile.png"
+                />
+                <img
+                  class="fp-slide-img"
+                  src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/May-Special.png"
+                  alt="May Specials"
+                />
+              </picture>
+            </a>
+          </div>
+
+          <div class="fp-slide">
+            <a href="/products" class="fp-slide-link">
+              <picture>
+                <source
+                  media="(max-width: 768px)"
+                  srcset="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/May-giveaway-mobile.png"
+                />
+                <img
+                  class="fp-slide-img"
+                  src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/May-giveaway.jpg"
+                  alt="May Giveaway"
+                />
+              </picture>
+            </a>
+          </div>
+        </div>
+
+        <button
+          class="fp-carousel-arrow fp-carousel-prev"
+          id="prevBtn"
+          aria-label="Previous slide"
+        >
+          &#8249;
+        </button>
+
+        <button
+          class="fp-carousel-arrow fp-carousel-next"
+          id="nextBtn"
+          aria-label="Next slide"
+        >
+          &#8250;
+        </button>
+
+        <div class="fp-carousel-dots" id="carouselDots">
+          <button class="fp-dot active" aria-label="Slide 1"></button>
+          <button class="fp-dot" aria-label="Slide 2"></button>
+          <button class="fp-dot" aria-label="Slide 3"></button>
+        </div>
+      </section>
+
+      <!-- PRODUCT CATEGORIES -->
+      <section class="fp-categories">
+        <div class="fp-cat-row fp-cat-row-full">
+          <a href="/products" class="fp-cat-card">
+            <div class="fp-cat-header">
+              <h3>Pipe &amp; Fittings</h3>
+              <span>Explore Products &#8250;</span>
+            </div>
+            <div class="fp-cat-image">
+              <picture>
+                <source
+                  media="(max-width: 768px)"
+                  srcset="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/fittings-mobile.png"
+                />
+                <img
+                  src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/Fittings.png"
+                  alt="Pipe and Fittings"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+          </a>
+        </div>
+
+        <div class="fp-cat-row fp-cat-row-full">
+          <a href="/products" class="fp-cat-card">
+            <div class="fp-cat-header">
+              <h3>Tapware</h3>
+              <span>Explore Products &#8250;</span>
+            </div>
+            <div class="fp-cat-image">
+              <picture>
+                <source
+                  media="(max-width: 768px)"
+                  srcset="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/tapware-mobile.png"
+                />
+                <img
+                  src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/Tapware-1.png"
+                  alt="Tapware"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+          </a>
+        </div>
+
+        <div class="fp-cat-row fp-cat-row-half">
+          <a href="/products" class="fp-cat-card">
+            <div class="fp-cat-header">
+              <h3>Valves</h3>
+              <span>Explore Products &#8250;</span>
+            </div>
+            <div class="fp-cat-image">
+              <img
+                src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/Valves-2.png"
+                alt="Valves"
+                loading="lazy"
+              />
+            </div>
+          </a>
+
+          <a href="/products" class="fp-cat-card">
+            <div class="fp-cat-header">
+              <h3>Tools</h3>
+              <span>Explore Products &#8250;</span>
+            </div>
+            <div class="fp-cat-image">
+              <img
+                src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/Tools%201.png"
+                alt="Tools"
+                loading="lazy"
+              />
+            </div>
+          </a>
+        </div>
+
+        <div class="fp-cat-row fp-cat-row-half">
+          <a href="/products" class="fp-cat-card">
+            <div class="fp-cat-header">
+              <h3>Pumps</h3>
+              <span>Explore Products &#8250;</span>
+            </div>
+            <div class="fp-cat-image">
+              <img
+                src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/Pumps-3.png"
+                alt="Pumps"
+                loading="lazy"
+              />
+            </div>
+          </a>
+
+          <a href="/products" class="fp-cat-card">
+            <div class="fp-cat-header">
+              <h3>Accessories</h3>
+              <span>Explore Products &#8250;</span>
+            </div>
+            <div class="fp-cat-image">
+              <img
+                src="https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/Accessories-1.png"
+                alt="Accessories"
+                loading="lazy"
+              />
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- OLD WAY VS FORGE WAY -->
+      <section class="fp-old-vs-forge">
+        <div class="fp-old-vs-inner">
+          <p class="fp-ov-eyebrow">Old Way vs Forge Way</p>
+
+          <h2 class="fp-ov-title">
+            Stop doing supply runs <span>the hard way.</span>
+          </h2>
+
+          <p class="fp-ov-subtitle">
+            Traditional merchants cost time. Forge is built to keep plumbers
+            moving.
+          </p>
+
+          <div class="fp-ov-grid">
+            <article class="fp-ov-card fp-ov-old">
+              <div class="fp-ov-overlay"></div>
+              <div class="fp-ov-content">
+                <h3>The Old Way</h3>
+                <ul>
+                  <li><span class="bad">&#215;</span> Drive to the merchant</li>
+                  <li><span class="bad">&#215;</span> Wait at the counter</li>
+                  <li>
+                    <span class="bad">&#215;</span> Chase stock between stores
+                  </li>
+                  <li>
+                    <span class="bad">&#215;</span> Lose time between jobs
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="fp-ov-card fp-ov-forge">
+              <div class="fp-ov-overlay"></div>
+              <div class="fp-ov-content">
+                <h3>The Forge Way</h3>
+                <ul>
+                  <li>
+                    <span class="good">&#10003;</span> Order online 24/7
+                  </li>
+                  <li>
+                    <span class="good">&#10003;</span> Unlock trade pricing
+                  </li>
+                  <li>
+                    <span class="good">&#10003;</span> Same-day dispatch
+                  </li>
+                  <li>
+                    <span class="good">&#10003;</span> Delivered to site or door
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- MORE FROM FORGE -->
+      <section class="fp-more">
+        <div class="fp-more-heading">More from Forge</div>
+
+        <div class="fp-more-shell">
+          <div class="fp-more-pages" id="morePages">
+            <!-- PAGE 1 -->
+            <div class="fp-more-page">
+              <div class="fp-more-row top">
+                <div class="fp-more-card">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/download.jpg')"
+                  ></div>
+                  <div class="fp-more-card-body">
+                    <span class="fp-more-label">Refer a Mate</span>
+                    <a href="/signup" class="fp-more-btn blue">Get $100</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-03.jpg')"
+                  ></div>
+                  <div class="fp-more-card-body">
+                    <span class="fp-more-label">The Forge Way</span>
+                    <a href="/" class="fp-more-btn blue">Learn More</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-034.jpg')"
+                  ></div>
+                  <div class="fp-more-card-body top-left">
+                    <div>
+                      <div class="fp-more-kicker">Trade Portal</div>
+                      <a href="/signup" class="fp-more-btn blue">Register Now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="fp-more-row bottom">
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-106.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Our Team</span>
+                    <a href="/" class="fp-more-sm-btn">Learn More</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-058.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Download Our App</span>
+                    <a href="/" class="fp-more-sm-btn">Learn More</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-041.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">About Us</span>
+                    <a href="/" class="fp-more-sm-btn">Learn More</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-098.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Loyalty Program</span>
+                    <a href="/products" class="fp-more-sm-btn">Shop Now</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div class="fp-more-bg fp-more-bg-text">
+                    <div>
+                      Forge<br />
+                      Blog &amp;<br />
+                      <span>News</span>
+                    </div>
+                  </div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Forge News</span>
+                    <a href="/" class="fp-more-sm-btn">Read More</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PAGE 2 -->
+            <div class="fp-more-page">
+              <div class="fp-more-row top">
+                <div class="fp-more-card">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-106.jpg')"
+                  ></div>
+                  <div class="fp-more-card-body">
+                    <span class="fp-more-label">Our Values</span>
+                    <a href="/" class="fp-more-btn blue">Learn More</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-041.jpg')"
+                  ></div>
+                  <div class="fp-more-card-body">
+                    <span class="fp-more-label">Shipping Policy</span>
+                    <a href="/" class="fp-more-btn blue">Read More</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-034.jpg')"
+                  ></div>
+                  <div class="fp-more-card-body">
+                    <span class="fp-more-label">Return Policy</span>
+                    <a href="/" class="fp-more-btn blue">Read More</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="fp-more-row bottom">
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-098.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Our Services</span>
+                    <a href="/products" class="fp-more-sm-btn">Shop Now</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-058.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">April Specials</span>
+                    <a href="/products" class="fp-more-sm-btn">Shop Now</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-041.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Our Team</span>
+                    <a href="/" class="fp-more-sm-btn">Learn More</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div
+                    class="fp-more-bg"
+                    style="background-image: url('https://raw.githubusercontent.com/raynguyen-ai/forge-img/main/FORGE-TAPWARE-106.jpg')"
+                  ></div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Newsletter</span>
+                    <a href="/signup" class="fp-more-sm-btn">Subscribe</a>
+                  </div>
+                </div>
+
+                <div class="fp-more-card-sm">
+                  <div class="fp-more-bg fp-more-bg-text">
+                    <div>
+                      Forge<br />
+                      Contact<br />
+                      <span>Us</span>
+                    </div>
+                  </div>
+                  <div class="fp-more-card-sm-body">
+                    <span class="fp-more-sm-label">Contact Us</span>
+                    <a href="/" class="fp-more-sm-btn">Get in Touch</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="morePagination"
+            class="fp-more-pagination"
+            aria-label="More from Forge pagination"
+          ></div>
+        </div>
+      </section>
+
+      <!-- TRUST ICONS ROW -->
+      <section class="fp-trust-icons">
+        <div class="fp-trust-icons-inner">
+          <div class="fp-ti-item">
+            <img
+              src="https://forgeplumbing.com.au/web/image/338508-dc08ccdb/Same%20Day%20Dispatch.svg"
+              alt="Same Day Dispatch"
+              loading="lazy"
+            />
+            <strong>Same Day Dispatch</strong>
+            <span>before 3:30pm</span>
+          </div>
+
+          <div class="fp-ti-item">
+            <img
+              src="https://forgeplumbing.com.au/web/image/338509-3e7d7a2c/Free%20Delivery.svg"
+              alt="Free Delivery"
+              loading="lazy"
+            />
+            <strong>Free Delivery</strong>
+            <span>over $200</span>
+          </div>
+
+          <div class="fp-ti-item">
+            <img
+              src="https://forgeplumbing.com.au/web/image/338510-62ac2da5/365%20Day%20Returns.svg"
+              alt="365 Day Returns"
+              loading="lazy"
+            />
+            <strong>365 Day Returns</strong>
+            <span>&nbsp;</span>
+          </div>
+
+          <div class="fp-ti-item">
+            <img
+              src="https://forgeplumbing.com.au/web/image/338511-c4b5ad57/Conistent%20Prices.svg"
+              alt="Consistent Prices"
+              loading="lazy"
+            />
+            <strong>Consistent Prices</strong>
+            <span>&nbsp;</span>
+          </div>
+
+          <div class="fp-ti-item">
+            <img
+              src="https://forgeplumbing.com.au/web/image/338512-24c96f3e/Licensed%20Plummers.svg"
+              alt="Licensed Plumbers Only"
+              loading="lazy"
+            />
+            <strong>Licensed Plumbers Only</strong>
+            <span>&nbsp;</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="common.js"></script>
+    <script src="home.js"></script>
+  </body>
+</html>
